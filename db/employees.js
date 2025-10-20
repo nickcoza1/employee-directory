@@ -8,7 +8,7 @@ const employees = [
   { id: 7, name: "Averell Santino" },
   { id: 8, name: "Constantina Connue" },
   { id: 9, name: "Verile Bondesen" },
-  { id: 10, name: "Gwen Grollmann" },
+  { id: 10, name: "Gwen Grollmann" }
 ];
 
 export default employees;
